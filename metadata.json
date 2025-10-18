@@ -1,0 +1,5 @@
+{
+  "name": "Saudi League Predictions",
+  "description": "An application for predicting Saudi League match outcomes, earning points based on accuracy, and entering prize draws. It features live scores, leaderboards, and user profiles.",
+  "requestFramePermissions": []
+}
